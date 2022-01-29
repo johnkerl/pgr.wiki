@@ -12,16 +12,16 @@ Here are some screenshots:
 
 ![fs.jpg](https://github.com/johnkerl/pgr/blob/main/doc/pgr-figures/fs.jpg)
 
-# Where is pgr?
+# Setup and dependencies
 
-Here is the main script, written in Python: pgr. You will also need this file I/O module: tabutil_m.py. Save these with the file names just given, chmod +x pgr, and put them in your PATH.
+In this repo are the main script `pgr`, and the file-I/O module 1tabutil_m.py1. Save these with the file names just given, `chmod +x pgr`, and put them in your `PATH`.
 
-You also need Python and pylab. I am using Python 2.5.2 successfully. To find out if you have pylab, follow these instructions:
+You also need Python and `pylab`. To find out if you have `pylab`:
 
 shell_prompt$ python
 >>> import pylab
 
-If you get another >>> prompt, you have pylab; if not, you don’t. Presumably the version number of pylab matters; I don’t know what version is required. I use pgr successfully within the UA math department Linux network; you should be able to do so as well.
+I'm not aware of requirements to use a specific version of `pylab`.
 
 # Why pgr?
 
@@ -115,7 +115,7 @@ Options:
 
 # Examples
 
-This example uses some of my Perl scripts to generate and transform data.
+This example uses some of my [Perl scripts](https://github.com/johnkerl/scripts-math/tree/main/perllib) to generate and transform data.
 
 ```
 phatgen 256 10 40 | pfft -fo | pgr -n -xmax 256
@@ -133,8 +133,9 @@ I am actively using `pgr`, and I add features to it as they become necessary. I 
 
 # Availability
 
-pgr is released under the terms of the BSD 3-clause license. Please see the file LICENSE.txt for more details.
+`pgr` is released under the terms of the BSD 3-clause license. Please see the file LICENSE.txt for more details.
 
 # Last updated
 
-2009-08-24 
+* Content: 2009-08-24 
+* Port HTML doc to GitHub wiki: 2022-01-29
