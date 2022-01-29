@@ -18,8 +18,10 @@ In this repo are the main script `pgr`, and the file-I/O module 1tabutil_m.py1. 
 
 You also need Python and `pylab`. To find out if you have `pylab`:
 
+```
 shell_prompt$ python
 >>> import pylab
+```
 
 I'm not aware of requirements to use a specific version of `pylab`.
 
