@@ -4,7 +4,13 @@
 
 Here are some screenshots:
 
-TODO
+![etadot.jpg](https://github.com/johnkerl/pgr/blob/main/doc/pgr-figures/etadot.jpg)
+![bridge.jpg](https://github.com/johnkerl/pgr/blob/main/doc/pgr-figures/bridge.jpg)
+
+![tc.jpg](https://github.com/johnkerl/pgr/blob/main/doc/pgr-figures/tc.jpg)
+![histo.jpg](https://github.com/johnkerl/pgr/blob/main/doc/pgr-figures/histo.jpg)
+
+![fs.jpg](https://github.com/johnkerl/pgr/blob/main/doc/pgr-figures/fs.jpg)
 
 # Where is pgr?
 
